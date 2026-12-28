@@ -5,18 +5,18 @@
     <link>https://github.com/busanmarine/Japan_Taxi</link>
     <atom:link href="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
-    <description>택시 기사와 승객이 나누는 일본어 회화를 상황별로 익히는 시리즈 (전 8편). Part 01부터 차례대로 듣습니다.</description>
+    <description>택시 기사와 승객이 나누는 일본어 회화를 상황별로 익히는 시리즈 (전 8편). Part01부터 차례대로 듣습니다.</description>
     <itunes:author>부산마린</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:category text="Education"><itunes:category text="Language Learning" /></itunes:category>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Mon, 28 Dec 2026 09:08:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:15:00 +0900</lastBuildDate>
     <item>
-      <title>Part 01 · 인사와 목적지</title>
+      <title>택시에서 배우는 일본어 Part01 인사와 목적지</title>
       <link>https://github.com/busanmarine/Japan_Taxi/blob/main/taxi/taxi-01.mp3</link>
       <guid isPermaLink="false">japan-taxi-taxi-01</guid>
       <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <description>택시에서 배우는 일본어 · Part 01 · 인사와 목적지 — 택시를 타고 목적지를 말하고 인사 나누기</description>
+      <description>택시에서 배우는 일본어 Part01 인사와 목적지 — 택시를 타고 목적지를 말하고 인사 나누기</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-01.mp3" length="9504549" type="audio/mpeg" />
       <itunes:duration>732</itunes:duration>
       <itunes:episode>1</itunes:episode>
@@ -24,11 +24,11 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
-      <title>Part 02 · 요금과 결제</title>
+      <title>택시에서 배우는 일본어 Part02 요금과 결제</title>
       <link>https://github.com/busanmarine/Japan_Taxi/blob/main/taxi/taxi-02.mp3</link>
       <guid isPermaLink="false">japan-taxi-taxi-02</guid>
       <pubDate>Mon, 28 Dec 2026 09:01:00 +0900</pubDate>
-      <description>택시에서 배우는 일본어 · Part 02 · 요금과 결제 — 택시 요금 확인과 결제 표현</description>
+      <description>택시에서 배우는 일본어 Part02 요금과 결제 — 택시 요금 확인과 결제 표현</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-02.mp3" length="9439101" type="audio/mpeg" />
       <itunes:duration>725</itunes:duration>
       <itunes:episode>2</itunes:episode>
@@ -36,11 +36,11 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
-      <title>Part 03 · 길과 시간</title>
+      <title>택시에서 배우는 일본어 Part03 길과 시간</title>
       <link>https://github.com/busanmarine/Japan_Taxi/blob/main/taxi/taxi-03.mp3</link>
       <guid isPermaLink="false">japan-taxi-taxi-03</guid>
       <pubDate>Mon, 28 Dec 2026 09:02:00 +0900</pubDate>
-      <description>택시에서 배우는 일본어 · Part 03 · 길과 시간 — 가야 할 길과 걸리는 시간 묻기</description>
+      <description>택시에서 배우는 일본어 Part03 길과 시간 — 가야 할 길과 걸리는 시간 묻기</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-03.mp3" length="9061413" type="audio/mpeg" />
       <itunes:duration>702</itunes:duration>
       <itunes:episode>3</itunes:episode>
@@ -48,11 +48,11 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
-      <title>Part 04 · 짐과 안전</title>
+      <title>택시에서 배우는 일본어 Part04 짐과 안전</title>
       <link>https://github.com/busanmarine/Japan_Taxi/blob/main/taxi/taxi-04.mp3</link>
       <guid isPermaLink="false">japan-taxi-taxi-04</guid>
       <pubDate>Mon, 28 Dec 2026 09:03:00 +0900</pubDate>
-      <description>택시에서 배우는 일본어 · Part 04 · 짐과 안전 — 짐 싣기와 안전 운행 부탁하기</description>
+      <description>택시에서 배우는 일본어 Part04 짐과 안전 — 짐 싣기와 안전 운행 부탁하기</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-04.mp3" length="9405789" type="audio/mpeg" />
       <itunes:duration>724</itunes:duration>
       <itunes:episode>4</itunes:episode>
@@ -60,11 +60,11 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
-      <title>Part 05 · 부산 관광 안내</title>
+      <title>택시에서 배우는 일본어 Part05 부산 관광 안내</title>
       <link>https://github.com/busanmarine/Japan_Taxi/blob/main/taxi/taxi-05.mp3</link>
       <guid isPermaLink="false">japan-taxi-taxi-05</guid>
       <pubDate>Mon, 28 Dec 2026 09:04:00 +0900</pubDate>
-      <description>택시에서 배우는 일본어 · Part 05 · 부산 관광 안내 — 승객에게 부산 관광지를 소개하기</description>
+      <description>택시에서 배우는 일본어 Part05 부산 관광 안내 — 승객에게 부산 관광지를 소개하기</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-05.mp3" length="11004501" type="audio/mpeg" />
       <itunes:duration>827</itunes:duration>
       <itunes:episode>5</itunes:episode>
@@ -72,11 +72,11 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
-      <title>Part 06 · 맛집과 날씨</title>
+      <title>택시에서 배우는 일본어 Part06 맛집과 날씨</title>
       <link>https://github.com/busanmarine/Japan_Taxi/blob/main/taxi/taxi-06.mp3</link>
       <guid isPermaLink="false">japan-taxi-taxi-06</guid>
       <pubDate>Mon, 28 Dec 2026 09:05:00 +0900</pubDate>
-      <description>택시에서 배우는 일본어 · Part 06 · 맛집과 날씨 — 현지 맛집과 날씨 이야기 나누기</description>
+      <description>택시에서 배우는 일본어 Part06 맛집과 날씨 — 현지 맛집과 날씨 이야기 나누기</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-06.mp3" length="10965117" type="audio/mpeg" />
       <itunes:duration>829</itunes:duration>
       <itunes:episode>6</itunes:episode>
@@ -84,11 +84,11 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
-      <title>Part 07 · 공항과 호텔</title>
+      <title>택시에서 배우는 일본어 Part07 공항과 호텔</title>
       <link>https://github.com/busanmarine/Japan_Taxi/blob/main/taxi/taxi-07.mp3</link>
       <guid isPermaLink="false">japan-taxi-taxi-07</guid>
       <pubDate>Mon, 28 Dec 2026 09:06:00 +0900</pubDate>
-      <description>택시에서 배우는 일본어 · Part 07 · 공항과 호텔 — 공항·호텔 이동 관련 표현</description>
+      <description>택시에서 배우는 일본어 Part07 공항과 호텔 — 공항·호텔 이동 관련 표현</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-07.mp3" length="11047149" type="audio/mpeg" />
       <itunes:duration>835</itunes:duration>
       <itunes:episode>7</itunes:episode>
@@ -96,11 +96,11 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
-      <title>Part 08 · 헤어질 때와 비상 상황</title>
+      <title>택시에서 배우는 일본어 Part08 헤어질 때와 비상 상황</title>
       <link>https://github.com/busanmarine/Japan_Taxi/blob/main/taxi/taxi-08.mp3</link>
       <guid isPermaLink="false">japan-taxi-taxi-08</guid>
       <pubDate>Mon, 28 Dec 2026 09:07:00 +0900</pubDate>
-      <description>택시에서 배우는 일본어 · Part 08 · 헤어질 때와 비상 상황 — 작별 인사와 비상 상황 대처</description>
+      <description>택시에서 배우는 일본어 Part08 헤어질 때와 비상 상황 — 작별 인사와 비상 상황 대처</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-08.mp3" length="10114005" type="audio/mpeg" />
       <itunes:duration>773</itunes:duration>
       <itunes:episode>8</itunes:episode>
