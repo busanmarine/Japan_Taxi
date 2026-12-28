@@ -8,14 +8,14 @@
 | 폴더 | 시리즈 | 피드 | 파일 |
 |---|---|---|---|
 | `taxi/` | 택시에서 배우는 일본어 (전 8편) | `taxi/feed.xml` | `taxi/taxi-01.mp3` ~ `taxi/taxi-08.mp3` |
-| `n5/` | JLPT N5 (24편 예정) | `n5/feed.xml` | `n5/n5-01.mp3` ~ |
+| — | JLPT N5 (24편 예정) | 별도 저장소 `busanmarine/JLPT_N5` 의 `n5/feed.xml` | `busanmarine/JLPT_N5` 의 `n5/n5-01.mp3` ~ |
 
 - 피드 주소 (raw): `https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/feed.xml`
 - `JapanRadio` 앱의 **택시에서 배우는 일본어** 강좌가 이 피드를 읽습니다.
 
 ## 규칙
 
-1. **파일 이름은 영문·숫자만** 씁니다 (URL 안전): `taxi/taxi-01.mp3`, `n5/n5-01.mp3`.
+1. **파일 이름은 영문·숫자만** 씁니다 (URL 안전): `taxi/taxi-01.mp3`.
    한글·공백·특수문자는 URL 인코딩 문제와 앱 재생 오류를 만들 수 있습니다.
 2. **피드에는 Part 01 → Part 08 처럼 오름차순으로** `<item>` 을 적습니다.
    `JapanRadio` 의 RSS 파서는 피드에 적힌 순서를 그대로 재생 순서로 씁니다.
@@ -25,17 +25,17 @@
 4. `<itunes:duration>` 은 초(정수)로 적습니다. 예: 12분 11초 → `731`.
 5. 파일당 100MB 미만, MP3(48kHz 스테레오 104kbps 내외)로 올립니다.
 
-## JLPT N5 시리즈 추가 방법 (`n5/`)
+## JLPT N5 시리즈
 
-1. `n5/` 폴더를 만들고 MP3 를 `n5/n5-01.mp3`, `n5/n5-02.mp3` … 로 올립니다.
-2. `taxi/feed.xml` 을 복사해 제목·설명·enclosure·guid(`japan-n5-n5-01` 형식)·duration 만 바꿔 `n5/feed.xml` 을 만듭니다.
-   - 채널 제목 예: `JLPT N5 일본어`
-   - `guid`: `japan-n5-n5-01` ~ `japan-n5-n5-24`
-   - `<item>` 순서: n5-01 → n5-24 오름차순
-3. 커밋·푸시하면 `https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/n5/feed.xml` 이 바로 공개됩니다.
-   (앱에 `n5` 코스를 추가하면 새 회차가 자동으로 뜹니다.)
-4. 올린 뒤 확인:
-   ```bash
-   curl -sI https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/n5/feed.xml | head -1
-   curl -sI -H "Range: bytes=0-1023" https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/n5/n5-01.mp3 | head -1
-   ```
+`JLPT N5` 시리즈는 이 저장소가 아니라 별도 공개 저장소 **`busanmarine/JLPT_N5`** 에 있습니다.
+
+- 피드: `https://raw.githubusercontent.com/busanmarine/JLPT_N5/main/n5/feed.xml`
+- 파일: `n5/n5-01.mp3` ~ (24편 예정)
+- 추가 방법은 그 저장소의 `README.md` 를 보세요.
+
+## 확인 방법
+
+```bash
+curl -sI https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/feed.xml | head -1
+curl -sI -H "Range: bytes=0-1023" https://raw.githubusercontent.com/busanmarine/Japan_Taxi/main/taxi/taxi-01.mp3 | head -1
+```
